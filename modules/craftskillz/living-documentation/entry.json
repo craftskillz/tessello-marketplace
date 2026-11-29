@@ -32,6 +32,11 @@
       "version": "1.5.0",
       "url": "https://craftskillz.github.io/tessello-living-documentation/1.5.0.zip",
       "sha256": "fdda0fda33035beda1bad5d39626f348300c1df8001690d45ace84ad3c213e78"
+    },
+    {
+      "version": "1.6.0",
+      "url": "https://craftskillz.github.io/tessello-living-documentation/1.6.0.zip",
+      "sha256": "f808cf67a7b3c1872fbf9941c8aa06172fad1810b52ae9d0674b078d58c4f2f0"
     }
   ]
 }
