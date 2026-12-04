@@ -12,6 +12,11 @@
       "version": "0.7.0",
       "url": "https://craftskillz.github.io/tessello-watch-later/0.7.0.zip",
       "sha256": "8ede930ff603169954a145abb35e91ad86552bda38f260d38b70164836fb2781"
+    },
+    {
+      "version": "0.8.0",
+      "url": "https://craftskillz.github.io/tessello-watch-later/0.8.0.zip",
+      "sha256": "09977ee97cc98d6f92c3a73239d151a2f558ca34a002956a5cf91dd905306254"
     }
   ]
 }
